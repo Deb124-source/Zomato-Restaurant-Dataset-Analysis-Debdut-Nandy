@@ -1,6 +1,6 @@
 # Zomato Restaurant Dataset Analysis 🍽️📊
 
-A comprehensive Data Analysis project on the **Zomato Restaurant Dataset** aimed at uncovering valuable insights about restaurant trends, customer preferences, ratings, cuisines, pricing, and online delivery services using Python and Data Visualization techniques. The project demonstrates the complete Data Analytics workflow including data cleaning, preprocessing, exploratory data analysis (EDA), and visualization. ([GitHub][1])
+A comprehensive Data Analysis project on the **Zomato Restaurant Dataset** aimed at uncovering valuable insights about restaurant trends, customer preferences, ratings, cuisines, pricing, and online delivery services using Python and Data Visualization techniques. The project demonstrates the complete Data Analytics workflow including data cleaning, preprocessing, exploratory data analysis (EDA), and visualization. 
 
 ---
 
@@ -15,7 +15,7 @@ The food industry generates massive amounts of data every day. This project anal
 * How many restaurants provide online delivery?
 * Which cities receive the highest number of customer votes?
 
-Through visual analysis, the project helps understand customer behavior and restaurant market trends. ([GitHub][1])
+Through visual analysis, the project helps understand customer behavior and restaurant market trends. 
 
 ---
 
